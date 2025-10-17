@@ -1,0 +1,6 @@
+This is an example text file for testing the Python program.
+Python is a popular programming language.
+We can test the function of this code with an example.
+The program should count how many times each word appears.
+Let's add more Python code examples to test this program thoroughly.
+
